@@ -7,3 +7,4 @@ backend/node_modules/
 dist/
 build/
 *.log
+backend/.git_backend_backup/
